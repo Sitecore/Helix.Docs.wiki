@@ -1,1 +1,3 @@
-Welcome to the Helix.Docs wiki!
+This repository hosts the source material for the Sitecore Helix Recommended Practices, found at [helix.sitecore.net](http://helix.sitecore.net).
+
+Subject to approval by the Sitecore Helix Working Group, we do accept community contributions to Sitecore Helix, from grammar and typo corrections to large additions and changes. This wiki contains (will contain) information on the processes used for making updates and additions to Sitecore Helix.
