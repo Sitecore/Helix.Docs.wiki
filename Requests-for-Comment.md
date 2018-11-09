@@ -1,6 +1,6 @@
 For significant changes or additions to Sitecore Helix, the Sitecore Helix Working Group may post a Request for Comment (RFC) as a GitHub Issue, tagged with `RFC`.
 
-[Current Sitecore Helix RFCs](/Sitecore/Helix.Docs/issues?q=is%3Aopen+is%3Aissue+label%3ARFC)
+<a href="/Sitecore/Helix.Docs/issues?q=is%3Aopen+is%3Aissue+label%3ARFC">![View Current Sitecore Helix RFCs](https://dabuttonfactory.com/button.png?t=View+Current+Sitecore+Helix+RFCs&f=Open+Sans-Bold&ts=19&tc=fff&hp=20&vp=8&c=4&bgt=unicolored&bgc=0366d6)</a>
 
 ## How you can contribute to Sitecore Helix RFCs
 
